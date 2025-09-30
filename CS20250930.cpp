@@ -1,18 +1,12 @@
 #include <iostream>
 
-class Bitmap
+class Image
 {
-    struct Bit
-    {
-        int X;
-        int Y;
-        short RGB[3];
-		//int Color; // 0xRRGGBB
-    };
-
-	int Width;
-	int Height;
-    Bit* bits;
+    int X;
+    int Y;
+    short R;
+    short G;
+    short B;
 };
 
 int main()
